@@ -18,4 +18,6 @@
 
    - weak spam filtering by trying to send different types of spam
 
+   - unauthorized access exposure by checking for different mechanism to connect to a target machine (telnet, SSH, RDP ...)
+
 * Additional tools for persforming human-guided attacks (like sending a phishing email to test the security awareness of employees)
