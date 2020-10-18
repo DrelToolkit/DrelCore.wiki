@@ -20,4 +20,12 @@
 
    - unauthorized access exposure by checking for different mechanism to connect to a target machine (telnet, SSH, RDP ...)
 
-* Additional tools for persforming human-guided attacks (like sending a phishing email to test the security awareness of employees)
+   - weak security configuration by trying to trigger DoS/DDoS attacks to APIs of the application
+   
+* Additional tools for persforming human-guided attacks such as:
+
+   - sending a phishing email to test the security awareness of employees
+    
+   - installing an agent that gains control of a target VM (from which further attacks can be triggered), can be combined with the phishing tool
+
+
