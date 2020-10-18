@@ -34,3 +34,23 @@
 
    - identity hiding tool that can be used to anonymise the attacking instance while performing any of the vulnerability checks
 
+* Integration with some of the currently most popular free and commercial tools for penetration testing and application security analysis such as:
+
+   - NMap
+
+   - Metasplot
+
+   - John the Ripper
+ 
+   - THC Hydra
+
+   - Aircrack-Ng	
+
+   - OWASP Zed
+
+   - Maltego
+
+   - Cain and Abel
+
+  
+
