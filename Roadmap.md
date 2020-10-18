@@ -21,6 +21,8 @@
    - unauthorized access exposure by checking for different mechanism to connect to a target machine (telnet, SSH, RDP ...)
 
    - weak security configuration by trying to trigger DoS/DDoS attacks to APIs of the application
+
+   - weak protection of the leveraged framework (like Spring or Java EE) or particular application server (like Tomcat) whereby certain default ports and URL are exposed by the framework/application server 
    
 * Additional tools for persforming human-guided attacks such as:
 
