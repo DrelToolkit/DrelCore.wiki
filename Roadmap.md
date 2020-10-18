@@ -16,4 +16,6 @@
  
    - checking for insufficient transport layer protection by checking for non-TLS APIs exposed by the application
 
+   - weak spam filtering by trying to send different types of spam
+
 * Additional tools for persforming human-guided attacks (like sending a phishing email to test the security awareness of employees)
