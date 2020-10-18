@@ -26,7 +26,7 @@
 
     - predefined set of specific high-risk vulnerabilities 
    
-* Additional tools for persforming human-guided attacks such as:
+* Additional tools for performing human-guided attacks such as:
 
    - sending a phishing email to test the security awareness of employees
     
