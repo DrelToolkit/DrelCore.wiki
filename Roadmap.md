@@ -32,4 +32,5 @@
     
    - installing an agent that gains control of a target VM (from which further attacks can be triggered), can be combined with the phishing tool
 
+   - identity hiding tool that can be used to anonymise the attacking instance while performing any of the vulnerability checks
 
