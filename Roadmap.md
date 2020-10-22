@@ -52,5 +52,6 @@
 
    - Cain and Abel
 
-  
+* Local configuration scan of the target machine where the toolkit is running (scans for OS security leaks, application security misconfiguration, etc.)
+
 
