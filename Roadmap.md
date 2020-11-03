@@ -54,4 +54,6 @@
 
 * Local configuration scan of the target machine where the toolkit is running (scans for OS security leaks, application security misconfiguration, etc.)
 
+* Compliance checking of Oracle secure coding guidelines (as a static scan of the application's codebase): https://www.oracle.com/java/technologies/javase/seccodeguide.html 
+
 
